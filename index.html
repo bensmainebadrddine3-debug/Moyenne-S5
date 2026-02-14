@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Moyenne S5</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- jsPDF CDN -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+</head>
+<body>
+
+<div class="container">
+
+<button class="theme-toggle" onclick="toggleTheme()">🌙</button>
+
+<h1>📊 Calcul Moyenne S5</h1>
+
+<!-- ===== MODULES ===== -->
+
+<div class="card">
+<h2>Outils Mathématiques (Coef 4)</h2>
+<div class="inputs">
+<input type="number" placeholder="Examen" id="m1_exam" oninput="calculer()">
+<input type="number" placeholder="TD" id="m1_td" oninput="calculer()">
+<input type="number" placeholder="TP" id="m1_tp" oninput="calculer()">
+</div>
+<p>Moyenne : <span id="m1_res">0</span></p>
+</div>
+
+<div class="card">
+<h2>Compilation (Coef 4)</h2>
+<div class="inputs">
+<input type="number" placeholder="Examen" id="m2_exam" oninput="calculer()">
+<input type="number" placeholder="TD" id="m2_td" oninput="calculer()">
+<input type="number" placeholder="TP" id="m2_tp" oninput="calculer()">
+</div>
+<p>Moyenne : <span id="m2_res">0</span></p>
+</div>
+
+<div class="card">
+<h2>Recherche Opérationnelle (Coef 4)</h2>
+<div class="inputs">
+<input type="number" placeholder="Examen" id="m3_exam" oninput="calculer()">
+<input type="number" placeholder="TD" id="m3_td" oninput="calculer()">
+<input type="number" placeholder="TP" id="m3_tp" oninput="calculer()">
+</div>
+<p>Moyenne : <span id="m3_res">0</span></p>
+</div>
+
+<div class="card">
+<h2>Programmation Python (Coef 2)</h2>
+<div class="inputs">
+<input type="number" placeholder="Examen" id="m4_exam" oninput="calculer()">
+<input type="number" placeholder="TP" id="m4_tp" oninput="calculer()">
+</div>
+<p>Moyenne : <span id="m4_res">0</span></p>
+</div>
+
+<div class="card">
+<h2>Développement Web (Coef 2)</h2>
+<div class="inputs">
+<input type="number" placeholder="Examen" id="m5_exam" oninput="calculer()">
+<input type="number" placeholder="TP" id="m5_tp" oninput="calculer()">
+</div>
+<p>Moyenne : <span id="m5_res">0</span></p>
+</div>
+
+<div class="card">
+<h2>Génie Logiciel (Coef 2)</h2>
+<div class="inputs">
+<input type="number" placeholder="Examen" id="m6_exam" oninput="calculer()">
+<input type="number" placeholder="TD" id="m6_td" oninput="calculer()">
+</div>
+<p>Moyenne : <span id="m6_res">0</span></p>
+</div>
+
+<div class="card">
+<h2>Business Intelligence (Coef 1)</h2>
+<div class="inputs">
+<input type="number" placeholder="Examen" id="m7_exam" oninput="calculer()">
+</div>
+<p>Moyenne : <span id="m7_res">0</span></p>
+</div>
+
+<div class="card">
+<h2>Théorie d'Information (Coef 1)</h2>
+<div class="inputs">
+<input type="number" placeholder="Examen" id="m8_exam" oninput="calculer()">
+</div>
+<p>Moyenne : <span id="m8_res">0</span></p>
+</div>
+
+<!-- ===== RESULT ===== -->
+
+<div class="result-card">
+<h2>Moyenne Générale</h2>
+<p id="moyenne_generale">0</p>
+<p id="decision"></p>
+
+<div class="progress-container">
+<div id="progress-bar"></div>
+</div>
+
+<button onclick="generatePDF()" class="pdf-btn">
+📄 Télécharger PDF
+</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
